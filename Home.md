@@ -1,5 +1,3 @@
-Welcome to the overlaytools wiki!
-
 ## 使い方
 
 ### ダウンロード
