@@ -4,8 +4,11 @@ Welcome to the overlaytools wiki!
 
 ### ダウンロード
 
-[Releases(latest)](https://github.com/ndekopon/overlaytools/releases/latest)にあるoverlaytools-YYYYmmdd.zip をダウンロードする。
+[Releases(latest)](https://github.com/ndekopon/overlaytools/releases/latest)にあるoverlaytools-YYYYmmdd.zip をダウンロードする。  
 読み書き権限のあるフォルダに解凍する。
+
+(参考) 2023/10/14時点のZIPの中身  
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/0df9cbdf-e938-49e1-81bb-c7b7b76b1625)
 
 
 ### Apex Legends側の設定
@@ -39,11 +42,29 @@ Steam/EA Appのゲームのプロパティから、起動オプションに以�
 +cl_liveapi_enabled 1
 ```
 
+### OBS Studio側の設定
+
+OBSを起動し、ソースに`ブラウザ`を追加  
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/78c4b6f8-8e1e-4886-a8dd-8aabe30f83f2)
+
+
+わかりやすい名前をつけて新規作成  
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/6e5c4be0-31bf-4f31-9330-607acc2950d9)
+
+
+ローカルファイルにチェックを入れ、解凍したファイルの中の `htdocs\overlay.html` を指定する。  
+幅、高さを1920px,1080pxに指定し、CSSはデフォルトのまま、または削除してOKを選択する。  
+※画像は`E:\overlaytools`に解凍したので`E:\overlaytools\htdocs\overlay.html`を指定  
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/7a113758-3e0d-423d-80e3-4d2fd9bae329)
+
+
+
 ### 起動手順
 
 1. apexliveapi_proxy.exe を起動する
 2. webapi-config.exe を起動する(管理画面)
 3. Apex Legendsを起動する
+4. OBS Studioを起動する(もしくはソースの再読み込みボタンを押す)
 
 ※管理画面
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/c890db5b-e8eb-471b-acda-208c08c2c302)
