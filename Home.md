@@ -68,3 +68,16 @@ OBSを起動し、ソースに`ブラウザ`を追加
 
 ※管理画面
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/c890db5b-e8eb-471b-acda-208c08c2c302)
+
+## 管理画面での設定
+
+### トーナメント設定 ※必須
+
+マッチリザルトとチーム設定はトーナメント毎に保存される。  
+累計ポイント計算の区切りをつけるため、カスタム大会毎にトーナメントを変更する必要がある。
+
+左メニューの `Tournament` > `set` を選び、`Create new tournament`の入力欄にトーナメントの名前を入力する。  
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/0ba68b6c-a6c0-4758-9dae-e64d240e6e45)
+
+トーナメントが作成されると以下のようにトーナメントが選択された状態になる。  
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/9afebad6-ba52-48c3-87ac-62c739ff0a14)
