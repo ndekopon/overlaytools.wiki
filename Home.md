@@ -64,7 +64,11 @@ OBSを起動し、ソースに`ブラウザ`を追加
 3. Apex Legendsを起動する
 4. OBS Studioを起動する(もしくはソースの再読み込みボタンを押す)
 
-※管理画面
+※本体動作画面(`apexliveapi_proxy.exe`)  
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/acac0f68-a5d8-40fd-b119-198a2f26755f)
+
+
+※管理画面(`webapi-config.exe`)  
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/c890db5b-e8eb-471b-acda-208c08c2c302)
 
 ## 管理画面での設定
