@@ -1,8 +1,21 @@
 ## 使い方
 
-### ダウンロード
+### ダウンロード＆インストール
 
-[Releases(latest)](https://github.com/ndekopon/overlaytools/releases/latest)にあるoverlaytools-YYYYmmdd.zip をダウンロードする。  
+#### MSIインストーラーの場合
+
+[Releases](https://github.com/ndekopon/overlaytools/releases/latest) の `Assets` にある `overlaytools-installer.msi` をダウンロードする。  
+ダウンロード後、実行することでスタートメニューに `overlaytools > apexliveapi_proxy` と `overlaytools > webapi-config` が追加される。
+
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/abbdc553-71f8-4036-b77a-a8a1cc3328d3)
+
+※実際のファイル類は `%LocalAppData%\overlaytools` に存在する。
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/a58ea6c0-8ade-4033-82db-4702bb70ff11)
+
+
+#### ZIPファイルの場合
+
+[Releases](https://github.com/ndekopon/overlaytools/releases/latest) の `Assets` にある `overlaytools-YYYYmmdd.zip` をダウンロードする。  
 読み書き権限のあるフォルダに解凍する。
 
 (参考) 2023/10/14時点のZIPの中身  
@@ -50,7 +63,16 @@ OBSを起動し、ソースに`ブラウザ`を追加
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/6e5c4be0-31bf-4f31-9330-607acc2950d9)
 
 
-ローカルファイルにチェックを入れ、解凍したファイルの中の `htdocs\overlay.html` を指定する。  
+ローカルファイルにチェックを入れ、参照をクリックして出てきたダイアログに以下を入力する。
+
+```
+%LocalAppData%\overlaytools\htdocs\overlay.js
+```
+
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/98a29b31-6457-4942-9cbe-3261ab278762)
+
+
+※ZIPをダウンロードした場合は、解凍したファイルの中の `htdocs\overlay.html` を指定する。  
 幅、高さを1920px,1080pxに指定し、CSSはデフォルトのまま、または削除してOKを選択する。  
 ※画像は`E:\overlaytools`に解凍したので`E:\overlaytools\htdocs\overlay.html`を指定  
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/7a113758-3e0d-423d-80e3-4d2fd9bae329)
@@ -59,16 +81,16 @@ OBSを起動し、ソースに`ブラウザ`を追加
 
 ### 起動手順
 
-1. apexliveapi_proxy.exe を起動する
-2. webapi-config.exe を起動する(管理画面)
+1. apexliveapi_proxy を起動する
+2. webapi-config を起動する(管理画面)
 3. Apex Legendsを起動する
 4. OBS Studioを起動する(もしくはソースの再読み込みボタンを押す)
 
-※本体動作画面(`apexliveapi_proxy.exe`)  
+※本体動作画面(`apexliveapi_proxy`)  
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/acac0f68-a5d8-40fd-b119-198a2f26755f)
 
 
-※管理画面(`webapi-config.exe`)  
+※管理画面(`webapi-config`)  
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/c890db5b-e8eb-471b-acda-208c08c2c302)
 
 ## 管理画面での設定
