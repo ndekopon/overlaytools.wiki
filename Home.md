@@ -69,7 +69,7 @@ OBSを起動し、ソースに`ブラウザ`を追加
 %LocalAppData%\overlaytools\htdocs\overlay.html
 ```
 
-![image](https://github.com/ndekopon/overlaytools/assets/92087784/7354ace0-7834-4970-82d4-c969ab24abde)
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/482f23d4-ddcf-45c0-b23a-324c503c7ea6)
 
 
 ※MSIインストーラー出ない場合は、解凍したファイルの中の `htdocs\overlay.html` を指定する。  
