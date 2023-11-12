@@ -66,13 +66,13 @@ OBSを起動し、ソースに`ブラウザ`を追加
 ローカルファイルにチェックを入れ、参照をクリックして出てきたダイアログに以下を入力する。
 
 ```
-%LocalAppData%\overlaytools\htdocs\overlay.js
+%LocalAppData%\overlaytools\htdocs\overlay.html
 ```
 
-![image](https://github.com/ndekopon/overlaytools/assets/92087784/98a29b31-6457-4942-9cbe-3261ab278762)
+![image](https://github.com/ndekopon/overlaytools/assets/92087784/7354ace0-7834-4970-82d4-c969ab24abde)
 
 
-※ZIPをダウンロードした場合は、解凍したファイルの中の `htdocs\overlay.html` を指定する。  
+※MSIインストーラー出ない場合は、解凍したファイルの中の `htdocs\overlay.html` を指定する。  
 幅、高さを1920px,1080pxに指定し、CSSはデフォルトのまま、または削除してOKを選択する。  
 ※画像は`E:\overlaytools`に解凍したので`E:\overlaytools\htdocs\overlay.html`を指定  
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/7a113758-3e0d-423d-80e3-4d2fd9bae329)
