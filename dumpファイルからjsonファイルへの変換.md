@@ -2,7 +2,7 @@ LiveAPIから送信されたデータはdumpフォルダに出力される。
 
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/385b69df-4cb6-4f66-83e3-1cc7a10efb68)
 
-`C:\Users\<username>\Saved Games\Respawn\Apex\assets\temp\live_api` 配下に作成されるjsonファイルと似たような形式のファイルに変換する場合、dump2json.exeを利用する。
+`C:\Users\<username>\Saved Games\Respawn\Apex\assets\temp\live_api` 配下に作成されるjsonファイルと似たような形式のファイルに変換する場合、`dump2json.exe`を利用する(0.3.2以降)。
 
 変換したいdumpファイルを選択してドラッグし、`dump2json.exe`にドロップする。
 
