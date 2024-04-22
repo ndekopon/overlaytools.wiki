@@ -66,17 +66,26 @@ OBSを起動し、ソースに`ブラウザ`を追加
 ローカルファイルにチェックを入れ、参照をクリックして出てきたダイアログに以下を入力する。
 
 ```
-%LocalAppData%\overlaytools\htdocs\overlay.html
+%LocalAppData%\overlaytools\htdocs\base-overlay.html
 ```
 
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/482f23d4-ddcf-45c0-b23a-324c503c7ea6)
 
 
-※MSIインストーラー出ない場合は、解凍したファイルの中の `htdocs\overlay.html` を指定する。  
+※MSIインストーラーではない場合は、解凍したファイルの中の `htdocs\base-overlay.html` を指定する。  
 幅、高さを1920px,1080pxに指定し、CSSはデフォルトのまま、または削除してOKを選択する。  
-※画像は`E:\overlaytools`に解凍したので`E:\overlaytools\htdocs\overlay.html`を指定  
+※画像は`E:\overlaytools`に解凍したので`E:\overlaytools\htdocs\base-overlay.html`を指定  
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/7a113758-3e0d-423d-80e3-4d2fd9bae329)
 
+最新の試合結果や、総合試合結果を表示する場合は、同様に以下のHTMLを指定してブラウザソースを作成する。
+
+```
+■最新試合結果オーバーレイ
+%LocalAppData%\overlaytools\htdocs\base-singleresult-overlay.html
+
+■総合試合結果オーバーレイ
+%LocalAppData%\overlaytools\htdocs\base-totalresult-overlay.html
+```
 
 
 ### 起動手順
