@@ -83,6 +83,9 @@ OBSを起動し、ソースに`ブラウザ`を追加
 ■最新試合結果オーバーレイ
 %LocalAppData%\overlaytools\htdocs\base-singleresult-overlay.html
 
+■最新試合詳細戦績オーバーレイ
+%LocalAppData%\overlaytools\htdocs\base-singleresultdetail-overlay.html
+
 ■総合試合結果オーバーレイ
 %LocalAppData%\overlaytools\htdocs\base-totalresult-overlay.html
 ```
