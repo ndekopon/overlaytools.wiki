@@ -27,6 +27,7 @@ StatsTokenから取得したリザルトデータの中に勝者が決まった�
 ## ダウンロードしたJSONファイルの配置
 
 トーナメントのリザルトデータが存在するフォルダ(※例:`data\tournaments\cda6e092bf98d80a70290faeeac68031\results`)に、リザルトを追加する。
+
 リザルトは「0.json」から始まる連番の名前にする。
 
 ![image](https://github.com/user-attachments/assets/b697ec2e-b897-4658-8942-08c20fead122)
