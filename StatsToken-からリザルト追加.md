@@ -33,6 +33,7 @@ StatsTokenから取得したリザルトデータの中に勝者が決まった�
 ![image](https://github.com/user-attachments/assets/b697ec2e-b897-4658-8942-08c20fead122)
 
 ※インストーラー版の場合、スタートの「overlaytools > htdocs」で htdocsフォルダを開き、一つ上のフォルダに移動すると data フォルダが見える。
+
 ![image](https://github.com/user-attachments/assets/dadc997a-54cd-4baf-85da-0916b242a0fe)
 
 ## オーバーレイ・管理画面の再読み込み
