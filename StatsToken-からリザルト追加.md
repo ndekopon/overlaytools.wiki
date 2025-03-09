@@ -30,7 +30,7 @@ StatsTokenから取得したリザルトデータの中に勝者が決まった�
 
 リザルトは「0.json」から始まる連番の名前にする。
 
-![image](https://github.com/user-attachments/assets/b697ec2e-b897-4658-8942-08c20fead122)
+![image](https://github.com/user-attachments/assets/941d3e5c-a9d5-4d2e-8c9f-3fd682405633)
 
 ※インストーラー版の場合、スタートの「overlaytools > htdocs」で htdocsフォルダを開き、一つ上のフォルダに移動すると data フォルダが見える。
 
