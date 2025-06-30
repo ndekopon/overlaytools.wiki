@@ -7,7 +7,7 @@
 [Releases](https://github.com/ndekopon/overlaytools/releases/latest) の `Assets` にある `overlaytools-installer.msi` をダウンロードする。  
 ダウンロード後、実行することでスタートメニューに `overlaytools > apexliveapi_proxy` と `overlaytools > webapi-config` が追加される。
 
-![image](https://github.com/ndekopon/overlaytools/assets/92087784/abbdc553-71f8-4036-b77a-a8a1cc3328d3)
+![image](https://github.com/user-attachments/assets/b33db12a-cbd4-463d-bf7f-c0c40ce0dbf6)
 
 ※実際のファイル類は `%LocalAppData%\overlaytools` に存在する。
 ![image](https://github.com/ndekopon/overlaytools/assets/92087784/a58ea6c0-8ade-4033-82db-4702bb70ff11)
@@ -24,28 +24,13 @@
 
 ### Apex Legends側の設定
 
-`C:\Users\<UserName>\Saved Games\Respawn\Apex\assets\temp\live_api\` 配下に `config.json` を配置する。
-※<UserName>の部分は自分の環境に置き換える
-配置するファイルは以下の通り。
+1. apexliveapi_proxy を起動する
+2. webapi-config を起動する(管理画面)
 
-```ini
-{
-	"settings": {
-		"cl_liveapi_use_v2": true,
-		"cl_liveapi_use_websocket": true,
-		"cl_liveapi_allow_requests": true,
-		"cl_liveapi_ws_retry_count": 5,
-		"cl_liveapi_ws_retry_time": 5,
-		"cl_liveapi_ws_timeout": 300,
-		"cl_liveapi_ws_keepalive": 10,
-		"cl_liveapi_use_protobuf": true,
-		"cl_liveapi_pretty_print_log": false
-	},
-	"servers": [
-		"ws://127.0.0.1:20080"
-	]
-}
-```
+webapi-config で、左メニューの `設定` を開き、`設定書き込み` を押下する。
+
+![image](https://github.com/user-attachments/assets/bfe6a9cb-0161-459d-bd47-d367eb8dc3b0)
+
 
 Steam/EA Appのゲームのプロパティから、起動オプションに以下を追加する。
 
@@ -99,11 +84,12 @@ OBSを起動し、ソースに`ブラウザ`を追加
 4. OBS Studioを起動する(もしくはソースの再読み込みボタンを押す)
 
 ※本体動作画面(`apexliveapi_proxy`)  
-![image](https://github.com/ndekopon/overlaytools/assets/92087784/acac0f68-a5d8-40fd-b119-198a2f26755f)
+![image](https://github.com/user-attachments/assets/3b7d5639-223c-4b9f-b8c2-5106cfaf8ef9)
 
 
 ※管理画面(`webapi-config`)  
-![image](https://github.com/ndekopon/overlaytools/assets/92087784/c890db5b-e8eb-471b-acda-208c08c2c302)
+![image](https://github.com/user-attachments/assets/ff23fe87-0304-49a3-ad08-89e0fd8620a0)
+
 
 ## 管理画面での設定
 
@@ -112,11 +98,12 @@ OBSを起動し、ソースに`ブラウザ`を追加
 マッチリザルトとチーム設定はトーナメント毎に保存される。  
 累計ポイント計算の区切りをつけるため、カスタム大会毎にトーナメントを変更する必要がある。
 
-左メニューの `Tournament` > `set` を選び、`Create new tournament`の入力欄にトーナメントの名前を入力する。  
-![image](https://github.com/ndekopon/overlaytools/assets/92087784/0ba68b6c-a6c0-4758-9dae-e64d240e6e45)
+左メニューの `トーナメント` > `新規作成・選択` を選び、`トーナメント新規作成`の入力欄にトーナメントの名前を入力する。  
+![image](https://github.com/user-attachments/assets/c949ae32-1f76-481a-af32-bad013b2ed50)
 
 トーナメントが作成されると以下のようにトーナメントが選択された状態になる。  
-![image](https://github.com/ndekopon/overlaytools/assets/92087784/9afebad6-ba52-48c3-87ac-62c739ff0a14)
+![image](https://github.com/user-attachments/assets/2d93ec17-4f46-4c9b-8d4f-5b107c0eaa4b)
+
 
 ### オブザーバー設定 ※必須
 
@@ -124,10 +111,10 @@ OBSを起動し、ソースに`ブラウザ`を追加
 というのもオブザーバーのカメラ変更イベントは、マッチに参加している全員のイベントが飛んでくる。
 LiveAPI単独では自分のイベントは区別がつかない。そのため自分のIDを選択して区別をつける。
 
-左メニューの `Observer` > `set` を選ぶ。  
-![image](https://github.com/ndekopon/overlaytools/assets/92087784/837810bc-9182-4653-882f-8eb85d6d49c4)
+左メニューの `オブザーバー` > `オブザーバー選択` を選ぶ。  
 
 ApexLegendsを起動し、カスタムマッチを作成してオブザーバーに入る。(マッチは始めなくてよい)
 
-その状態で get from lobby のボタンをクリックすることで表にIDと名前が表示されるので、自分の名前を選択する。
+その状態で `カスタムロビーから取得` のボタンをクリックすることで表にIDと名前が表示されるので、自分の名前を選択する。
 
+![image](https://github.com/user-attachments/assets/35b899a6-02d5-4307-8234-71a9edd5d9bc)
